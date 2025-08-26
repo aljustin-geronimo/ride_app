@@ -1,0 +1,2 @@
+from .ride_serializer import RideSerializer
+from .ride_event_serializer import RideEventSerializer
